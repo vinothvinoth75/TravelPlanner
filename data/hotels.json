@@ -1,0 +1,58 @@
+
+[
+  {
+    "hotel_id": "HT001",
+    "hotel_name": "Goa Beach Resort",
+    "location": "Goa",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18",
+    "guests": 2,
+    "price_per_night": 2000,
+    "total_price": 6000,
+    "rating": 4.5
+  },
+  {
+    "hotel_id": "HT002",
+    "hotel_name": "Palm Tree Hotel",
+    "location": "Goa",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18",
+    "guests": 2,
+    "price_per_night": 1500,
+    "total_price": 4500,
+    "rating": 4.2
+  },
+  {
+    "hotel_id": "HT003",
+    "hotel_name": "Luxury Sea View Hotel",
+    "location": "Goa",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18",
+    "guests": 2,
+    "price_per_night": 3500,
+    "total_price": 10500,
+    "rating": 4.8
+  },
+  {
+    "hotel_id": "HT004",
+    "hotel_name": "Budget Stay Goa",
+    "location": "Goa",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18",
+    "guests": 2,
+    "price_per_night": 1000,
+    "total_price": 3000,
+    "rating": 3.8
+  },
+  {
+    "hotel_id": "HT005",
+    "hotel_name": "Goa Family Suites",
+    "location": "Goa",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-18",
+    "guests": 4,
+    "price_per_night": 3000,
+    "total_price": 9000,
+    "rating": 4.6
+  }
+]

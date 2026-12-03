@@ -1,0 +1,10 @@
+﻿{
+    "budget":  10000,
+    "guests":  2,
+    "time_preference":  "morning",
+    "destination":  "Goa",
+    "from_city":  "Chennai",
+    "check_out":  "2027-01-18",
+    "check_in":  "2027-01-15",
+    "flight_date":  "2027-01-15"
+}
